@@ -1,0 +1,10 @@
+---
+  - name: _badName|Linux|RK
+    playbook: "bad_playbook.yml"
+
+  - name: good name|Windows|RW
+    playbook: "goodname.yml"
+
+  - playbook: "playme.yml"
+
+

@@ -1,0 +1,7 @@
+---
+    name: MyJob|Linux|RO
+    hosts: all
+    tasks:
+      - debug:
+          msg: "Hello"
+    

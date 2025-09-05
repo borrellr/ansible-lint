@@ -1,0 +1,7 @@
+---
+- name: playbook test something
+  hosts: all
+  tasks:
+    - name: Run read only command
+      ansible.builtin.command: "uname -a"
+...
