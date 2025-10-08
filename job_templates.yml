@@ -1,0 +1,113 @@
+---
+tower_job_templates:
+  - name: Get User Info|Linux|RO
+    description: This is an example job template created via Ansible.
+    job_type: run
+    inventory: Example Inventory
+    project: Example Project
+    playbook: getuserinfo.yml
+    credential: Example Credential
+    verbosity: 1
+    extra_vars:
+      example_variable: example_value
+    ask_variables_on_launch: true
+    become_enabled: true
+    diff_mode: false
+    timeout: 30
+    organization: Default
+    state: present
+  - playbook: getuserinfo.yml
+    description: This is an example job template created via Ansible.
+    job_type: run
+    inventory: Example Inventory
+    project: Example Project
+    credential: Example Credential
+    verbosity: 1
+    extra_vars:
+      example_variable: example_value
+    ask_variables_on_launch: true
+    become_enabled: true
+    diff_mode: false
+    timeout: 30
+    organization: Default
+    state: present
+  - name: Get User Info|LiNux|RO
+    description: This is an example job template created via Ansible.
+    job_type: run
+    inventory: Example Inventory
+    project: Example Project
+    playbook: getuserinfo.yml
+    credential: Example Credential
+    verbosity: 1
+    extra_vars:
+      example_variable: example_value
+    ask_variables_on_launch: true
+    become_enabled: true
+    diff_mode: false
+    timeout: 30
+    organization: Default
+    state: present
+  - name: Get User Info|Linux|rO
+    description: This is an example job template created via Ansible.
+    job_type: run
+    inventory: Example Inventory
+    project: Example Project
+    playbook: getuserinfo.yml
+    credential: Example Credential
+    verbosity: 1
+    extra_vars:
+      example_variable: example_value
+    ask_variables_on_launch: true
+    become_enabled: true
+    diff_mode: false
+    timeout: 30
+    organization: Default
+    state: present
+  - name: Get_User_Info|Linux|RO
+    description: This is an example job template created via Ansible.
+    job_type: run
+    inventory: Example Inventory
+    project: Example Project
+    playbook: getuserinfo.yml
+    credential: Example Credential
+    verbosity: 1
+    extra_vars:
+      example_variable: example_value
+    ask_variables_on_launch: true
+    become_enabled: true
+    diff_mode: false
+    timeout: 30
+    organization: Default
+    state: present
+  - name: Get User Info|Apple|RO
+    description: This is an example job template created via Ansible.
+    job_type: run
+    inventory: Example Inventory
+    project: Example Project
+    playbook: getuserinfo.yml
+    credential: Example Credential
+    verbosity: 1
+    extra_vars:
+      example_variable: example_value
+    ask_variables_on_launch: true
+    become_enabled: true
+    diff_mode: false
+    timeout: 30
+    organization: Default
+    state: present
+  - name: Get User Info|Linux|Admin
+    description: This is an example job template created via Ansible.
+    job_type: run
+    inventory: Example Inventory
+    project: Example Project
+    playbook: getuserinfo.yml
+    credential: Example Credential
+    verbosity: 1
+    extra_vars:
+      example_variable: example_value
+    ask_variables_on_launch: true
+    become_enabled: true
+    diff_mode: false
+    timeout: 30
+    organization: Default
+    state: present
