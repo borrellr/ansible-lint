@@ -1,16 +1,17 @@
 import re, yaml, ansiblelint.rules, ansiblelint.errors
 import typing as t
 from ansiblelint.file_utils import Lintable
+from ansiblelint.errors import MatchError
 
 class JobTemplateNameRule(ansiblelint.rules.AnsibleLintRule):
     id = 'CUSTOM001'
     description = 'Ensure job template names meets standard'
     severity = 'HIGH'
-    tags = ['naming', 'job_template']
+    tags = ['name', 'job_template']
     version_added = 'v4.0.0'
 
     pattern = re.compile(r'^[^_]+[^|]*\|(Linux|Windows)\|(RO|RW|ADMIN)$')
-    jobTemplatePattern = re.compile(r'job_templates.y?ml$')
+    jobTemplatePattern = re.compile(r'job_templates.ya?ml$')
 
     def matchyaml(self, file: Lintable) -> t.List[ansiblelint.errors.MatchError]:
         path = str(file.path)
@@ -19,7 +20,7 @@ class JobTemplateNameRule(ansiblelint.rules.AnsibleLintRule):
         if str(file.base_kind) != "text/yaml":
             return matches
        
-        if self.jobTemplatePattern.match is None:
+        if self.jobTemplatePattern.match(path) is None:
             return matches
 
         try:

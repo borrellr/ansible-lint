@@ -10,6 +10,7 @@ tower_job_templates:
     verbosity: 1
     extra_vars:
       example_variable: example_value
+      playbook_timeout: 120
     ask_variables_on_launch: true
     become_enabled: true
     diff_mode: false
@@ -25,6 +26,7 @@ tower_job_templates:
     verbosity: 1
     extra_vars:
       example_variable: example_value
+      playbook_timeout: timeout
     ask_variables_on_launch: true
     become_enabled: true
     diff_mode: false
